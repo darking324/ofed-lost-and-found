@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sharda Lost &amp; Found Board</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>🔍 Sharda Lost &amp; Found Board</h1>
+  <p>Lost something on campus? Found something? Post it here — no phone numbers, just a college email or a handle.</p>
+</header>
+
+<main>
+  <section class="card" id="post-section">
+    <h2>Post an item</h2>
+    <form id="item-form">
+      <div class="row">
+        <label>Type
+          <select id="type" required>
+            <option value="lost">Lost — I lost this</option>
+            <option value="found">Found — I found this</option>
+          </select>
+        </label>
+        <label>Category
+          <select id="category" required></select>
+        </label>
+      </div>
+      <label>What is it?
+        <input id="title" type="text" minlength="3" maxlength="80" placeholder="e.g. Blue water bottle" required>
+      </label>
+      <label>Description
+        <textarea id="description" minlength="10" maxlength="500" rows="3" placeholder="Colour, brand, marks — enough for the owner to recognise it (10–500 characters)" required></textarea>
+      </label>
+      <div class="row">
+        <label>Where? (campus place)
+          <select id="location" required></select>
+        </label>
+        <label>When?
+          <input id="date" type="date" required>
+        </label>
+      </div>
+      <div class="row">
+        <label>Your name (optional, made-up handle is fine)
+          <input id="contact_name" type="text" maxlength="40" placeholder="e.g. Aarav">
+        </label>
+        <label>Contact — college email or @handle (never a phone number)
+          <input id="contact_method" type="text" maxlength="80" placeholder="e.g. @yourhandle or you@sharda.ac.in" required>
+        </label>
+      </div>
+      <p class="hint">Privacy: use only made-up items in demos. No phone numbers, no real people's photos.</p>
+      <button type="submit">Post item</button>
+      <p id="form-error" class="error" role="alert"></p>
+      <p id="form-ok" class="ok"></p>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Find an item</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search by word — e.g. bottle, keys…">
+      <select id="f-type"><option value="">Lost &amp; found</option><option value="lost">Lost only</option><option value="found">Found only</option></select>
+      <select id="f-place"><option value="">All places</option></select>
+      <input id="f-date" type="date" title="Filter by date">
+      <label class="check"><input id="f-returned" type="checkbox"> Show returned items too</label>
+      <button id="clear-filters" type="button">Clear filters</button>
+    </div>
+    <p id="count"></p>
+    <div id="items" class="grid"></div>
+    <p id="load-error" class="error"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Built for the OfEd Campus Program (Brief 1) by Abhishek Kumar, B.Tech CSE (AI &amp; ML), Sharda University. Demo data only — all items are made up.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

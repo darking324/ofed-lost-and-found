@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #f4f6fb; color: #1c2433; line-height: 1.5; }
+header { background: #14346b; color: #fff; padding: 28px 20px; text-align: center; }
+header h1 { margin: 0 0 6px; font-size: 1.7rem; }
+header p { margin: 0; opacity: .9; }
+main { max-width: 960px; margin: 0 auto; padding: 20px; }
+.card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+h2 { margin-top: 0; }
+label { display: block; margin-bottom: 12px; font-weight: 600; font-size: .92rem; }
+input, select, textarea { width: 100%; padding: 9px 10px; margin-top: 4px; border: 1px solid #c3cad6; border-radius: 8px; font: inherit; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+button { background: #14346b; color: #fff; border: 0; padding: 10px 18px; border-radius: 8px; cursor: pointer; font: inherit; }
+button:hover { background: #0e2753; }
+button.secondary { background: #e8edf5; color: #14346b; }
+.hint { font-size: .85rem; color: #5a6478; }
+.error { color: #b00020; font-weight: 600; }
+.ok { color: #137333; font-weight: 600; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+.filters input, .filters select { width: auto; flex: 1 1 160px; margin-top: 0; }
+.filters .check { display: flex; align-items: center; gap: 6px; margin: 0; font-weight: 400; }
+.filters .check input { width: auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.item { border: 1px solid #dfe4ee; border-radius: 10px; padding: 14px; background: #fbfcff; }
+.item h3 { margin: 0 0 4px; }
+.badge { display: inline-block; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; }
+.badge.lost { background: #fde8e8; color: #9b1c1c; }
+.badge.found { background: #e2f3e5; color: #137333; }
+.badge.returned { background: #e8edf5; color: #5a6478; }
+.item p { margin: 4px 0; font-size: .93rem; }
+.item .meta { color: #5a6478; font-size: .85rem; }
+.item.returned { opacity: .65; }
+footer { text-align: center; color: #5a6478; font-size: .85rem; padding: 10px 20px 30px; }
+@media (max-width: 640px) { .row { grid-template-columns: 1fr; } }
